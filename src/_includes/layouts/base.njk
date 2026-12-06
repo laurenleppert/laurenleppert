@@ -6,13 +6,11 @@
   {% set pageTitle = title or site.title %}
   {% set pageDescription = description or site.description %}
   {% set pageImage = image or site.image %}
-  {% set canonicalUrl = canonical or (site.url ~ page.url) %}
+  {% set canonicalUrl = site.url ~ page.url %}
   <title>{{ pageTitle | escape }}</title>
   <meta name="description" content="{{ pageDescription | escape }}">
   <link rel="canonical" href="{{ canonicalUrl }}">
   {% if noindex %}<meta name="robots" content="noindex, follow">{% endif %}
-  {% if redirectTo %}<script>location.replace({{ redirectTo | dump | safe }} + location.hash);</script>
-  <meta http-equiv="refresh" content="0; url={{ redirectTo }}">{% endif %}
   <meta name="theme-color" content="#17131e" media="(prefers-color-scheme: dark)">
   <meta name="theme-color" content="#fcfaff" media="(prefers-color-scheme: light)">
   <meta property="og:type" content="website">

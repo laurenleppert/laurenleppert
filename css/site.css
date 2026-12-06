@@ -934,3 +934,16 @@
   margin-top:12px;
   max-width:62ch;
 }
+.site-shell .ll-app-grid.ll-app-solo {
+  grid-template-columns:minmax(0,1fr);
+  max-width:620px;
+}
+.site-shell .ll-more-link {
+  margin:28px 0 0;
+  font-size:15px;
+}
+.site-shell .ll-more-link a {
+  color:inherit;
+  text-decoration:underline;
+  text-underline-offset:.18em;
+}

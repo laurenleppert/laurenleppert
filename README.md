@@ -16,7 +16,7 @@ The development server uses port 8080 by default. To use another port, run `npm 
 
 | Location | Purpose |
 | --- | --- |
-| `src/index.njk` | Homepage, a one-page calling card: introduction and current role, what I work on, experience, a “What I build” showcase of Coastory and Leppert Labs, contact |
+| `src/index.njk` | Homepage, a one-page calling card: introduction and current role, what I work on, experience, a “What I build” showcase of Coastory with a small Leppert Labs link, contact |
 | `src/apps/rooklet/index.njk` | Rooklet overview and matching iOS / Android beta instructions |
 | `src/apps/rooklet/support/index.md` | Rooklet support and feedback contact |
 | `src/apps/rooklet/rooklet.json` | App identity and URLs inherited by its pages |
@@ -46,7 +46,7 @@ App pages use ordinary paths under the personal domain, so future apps do not ne
 - Rooklet product copy reflects Claude’s source review, including rough planning, meals, and movement, while keeping every module optional. Android beta links were approved for publication on 13 September 2026 and are stored in `androidBeta` in `src/apps/rooklet/rooklet.json`. The joining section explains Google Group membership, beta enrollment, and installation in that order. The iOS TestFlight link was approved for publication and verified on 15 September 2026. The overview has matching iOS and Android buttons leading to side-by-side platform instructions. The iOS invitation uses `iosBeta.joinUrl` from the app data; `src/_data/rooklet.js` also exposes that data globally. No pricing or release date is asserted.
 - **Rooklet privacy policy approved for publication on 12 September 2026.** The policy is at `src/apps/rooklet/privacy/index.md`, linked in the Rooklet footer, and uses the existing `lauren@velocicoder.dev` contact. It describes local planning records, optional step access, platform backups and support feedback. Terms and LLC operator details remain deferred; do not add them without approved content.
 
-The homepage’s “What I build” section showcases Coastory (cover, screenshot, Explore link) beside a Leppert Labs card. Rooklet pages keep their beta buttons and `#ios-beta` / `#android-beta` anchors but are not linked from the homepage. The stylesheet URL includes a content hash so returning visitors receive current styles.
+The homepage’s “What I build” section showcases Coastory (cover, screenshot, Explore link), with a small text link to Leppert Labs beneath it. Rooklet pages keep their beta buttons and `#ios-beta` / `#android-beta` anchors but are not linked from the homepage. The stylesheet URL includes a content hash so returning visitors receive current styles.
 
 ## Verification and publishing
 

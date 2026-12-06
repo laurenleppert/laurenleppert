@@ -6,7 +6,7 @@
 
 ## Purpose and approved positioning
 
-One-page calling card (6 December 2026): who Lauren is, her current role (Senior QA Analyst at IGS Energy), what she works on, a brief experience list, a “What I build” showcase with a Coastory card and a **leppertlabs.com** card (app building is a big part of who she is, so it gets a real section) (Leppert Labs, her one-person app studio, repo at `/Users/velocicoder/Repos/leppertlabs`) and contact. Keep it light and easy to grow later; Lauren may expand it. It is not a portfolio and must not read as available for hire. Coastory links to **coastory.app**. New app pages belong on Leppert Labs, not here.
+One-page calling card (6 December 2026): who Lauren is, her current role (Senior QA Analyst at IGS Energy), what she works on, a brief experience list, a “What I build” showcase of Coastory (app building is a big part of who she is) with only a small “See more of what I make at Leppert Labs” link under it pointing to **leppertlabs.com**. Do not mention Games for Gramma here: Lauren sees it as a footnote, not a showcase (Leppert Labs, her one-person app studio, repo at `/Users/velocicoder/Repos/leppertlabs`) and contact. Keep it light and easy to grow later; Lauren may expand it. It is not a portfolio and must not read as available for hire. Coastory links to **coastory.app**. New app pages belong on Leppert Labs, not here.
 
 - Lauren has built her own apps and websites, but has not been hired to design them for clients. Do not imply client development work.
 - Do not advertise availability or add hiring banners, testimonials, invented case studies, or achievement statistics. LinkedIn holds the detailed résumé.

@@ -7,18 +7,15 @@ layout: layouts/base.njk
       <h1>I make better software, whether I’m testing it or building it.</h1>
       <p>More than a decade in software quality shapes how I design, build, and test software. My own apps give me room to work through the whole process, from the first idea to something people can use.</p>
       <div class="ll-actions">
-        <a class="ll-primary" href="/#apps">Explore my apps <svg class="ll-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a><a class="ll-textlink" href="/#experience">My experience</a>
+        <a class="ll-primary" href="/#experience">My experience <svg class="ll-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a><a class="ll-textlink" href="/#apps">What I build</a>
       </div>
     </div>
-    <div class="ll-hero-art" aria-label="Coastory and Rooklet product previews">
+    <div class="ll-hero-art" aria-label="Coastory product preview">
       <span class="ll-made-by">made by me</span>
       <div class="ll-hero-phones">
         <div class="ll-orbit" aria-hidden="true"></div>
         <figure class="ll-phone ll-profile-phone">
           <img src="/images/apps/coastory-profile-2026-09.jpg" alt="Lauren’s Coastory profile, with coaster credits, parks visited, and favorite rides" width="660" height="1319">
-        </figure>
-        <figure class="ll-phone">
-          <img src="/images/apps/rooklet-today-2026-09-15.jpg" alt="Rooklet’s Today view, with a daily plan and example tasks" width="660" height="1434">
         </figure>
       </div>
     </div>
@@ -34,7 +31,7 @@ layout: layouts/base.njk
           </article>
           <article>
             <h3>Apps &amp; websites</h3>
-            <p>My own apps and websites are where I put product design, development, and testing into practice. The apps live at <a href="https://leppertlabs.com/">Leppert Labs</a>, my small studio.</p>
+            <p>My own apps and websites are where I put product design, development, and testing into practice. They live at <a href="https://leppertlabs.com/">Leppert Labs</a>, my small studio.</p>
           </article>
           <article>
             <h3>AI-assisted engineering workflows</h3>
@@ -42,57 +39,6 @@ layout: layouts/base.njk
           </article>
         </div>
       </div>
-    </section>
-    <section id="apps" class="ll-section ll-wrap" data-order="apps">
-      <div class="ll-section-head">
-        <h2>Selected projects</h2>
-        <p>Personal interests turned into products I design, build, and look after. The full collection, with support and privacy details for each app, lives at <a href="https://leppertlabs.com/">Leppert Labs</a>.</p>
-      </div>
-      <div class="ll-app-grid">
-        <article>
-          <div class="ll-app-cover">
-            <div class="ll-cover-title">
-              <img src="/images/apps/coastory-icon.webp" alt="" width="41" height="41">Every ride<br>has a story.
-            </div>
-            <figure class="ll-phone ll-profile-phone">
-              <img src="/images/apps/coastory-profile-2026-09.jpg" alt="Lauren’s Coastory profile, with coaster credits, parks visited, and favorite rides" width="660" height="1319">
-            </figure>
-          </div>
-          <div class="ll-app-desc">
-            <div class="ll-app-heading">
-              <h3>Coastory</h3>
-              <span class="ll-status">Available now</span>
-            </div>
-            <p>A place to keep your roller coaster history, revisit park visits, and remember the details of each ride.</p>
-            <p class="ll-ownership">My own product, from the first concept through development, testing, and release.</p>
-            <div class="ll-actions">
-              <a class="ll-textlink" href="{{ coastory.appUrl }}" target="_blank" rel="noopener noreferrer">Explore Coastory <svg class="ll-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
-            </div>
-          </div>
-        </article>
-        <article>
-          <div class="ll-app-cover rooklet">
-            <div class="ll-cover-title">
-              <img src="/images/apps/rooklet-icon.png" alt="" width="41" height="41">A little room<br>for your day.
-            </div>
-            <figure class="ll-phone">
-              <img src="/images/apps/rooklet-today-2026-09-15.jpg" alt="Rooklet’s Today view, with a daily plan and example tasks" width="660" height="1434">
-            </figure>
-          </div>
-          <div class="ll-app-desc">
-            <div class="ll-app-heading">
-              <h3>Rooklet</h3>
-              <span class="ll-status">In beta</span>
-            </div>
-            <p>A day-planning app for tasks, habits, meals, and movement. Capture something now, give it a rough week or month, or choose an exact day. Use the parts that help you and leave the rest.</p>
-            <p class="ll-ownership">My independent planning app, now in beta on iOS and Android.</p>
-            <div class="ll-actions">
-              <a class="ll-textlink" href="https://leppertlabs.com/apps/rooklet/">Explore Rooklet <svg class="ll-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
-            </div>
-          </div>
-        </article>
-      </div>
-      <p class="ll-more-apps"><span>Also at Leppert Labs: <a href="https://leppertlabs.com/apps/games-for-gramma/">Games for Gramma</a>, familiar games without ads, made first for my gramma.</span> <a class="ll-textlink" href="https://leppertlabs.com/">See all apps at Leppert Labs <svg class="ll-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></p>
     </section>
   </div>
   <section id="experience" class="ll-section ll-wrap">
@@ -107,11 +53,7 @@ layout: layouts/base.njk
       <div class="ll-career">
         <div class="ll-career-row">
           <strong>IGS Energy</strong><span>2025–present</span>
-          <p>Senior QA. I joined as a contractor in December 2025 and moved into a full-time role in late 2026. I own QA for a CRM team across planning, testing, automation, and release, including AI-assisted workflows.</p>
-        </div>
-        <div class="ll-career-row">
-          <strong>QA consulting</strong>
-          <p>Independent QA strategy, API testing, and payment-flow testing for startups and SaaS teams.</p>
+          <p>Senior QA Analyst. I own QA for a CRM team across planning, testing, automation, and release, including AI-assisted workflows.</p>
         </div>
         <div class="ll-career-row">
           <strong>Centauri Health Solutions</strong><span>2020–2025</span>
@@ -124,10 +66,54 @@ layout: layouts/base.njk
       </div>
     </div>
   </section>
+  <section id="apps" class="ll-section ll-wrap">
+    <div class="ll-section-head">
+      <h2>What I build</h2>
+      <p>Coastory is my passion project. Everything else I make lives at <a href="https://leppertlabs.com/">Leppert Labs</a>.</p>
+    </div>
+    <div class="ll-app-grid">
+      <article>
+        <div class="ll-app-cover">
+          <div class="ll-cover-title">
+            <img src="/images/apps/coastory-icon.webp" alt="" width="41" height="41">Every ride<br>has a story.
+          </div>
+          <figure class="ll-phone ll-profile-phone">
+            <img src="/images/apps/coastory-profile-2026-09.jpg" alt="Lauren’s Coastory profile, with coaster credits, parks visited, and favorite rides" width="660" height="1319">
+          </figure>
+        </div>
+        <div class="ll-app-desc">
+          <div class="ll-app-heading">
+            <h3>Coastory</h3>
+            <span class="ll-status">Available now</span>
+          </div>
+          <p>A place to keep your roller coaster history, revisit park visits, and remember the details of each ride.</p>
+          <p class="ll-ownership">My own product, from the first concept through development, testing, and release.</p>
+          <div class="ll-actions">
+            <a class="ll-textlink" href="{{ coastory.appUrl }}" target="_blank" rel="noopener noreferrer">Explore Coastory <svg class="ll-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
+          </div>
+        </div>
+      </article>
+      <article>
+        <div class="ll-app-cover ll-labs-cover">
+          <div class="ll-cover-title">More apps<br>and games.</div>
+          <svg class="ll-labs-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect x="1" y="1" width="38" height="38" rx="11" fill="#fff"/><path d="M14 9v20h13" fill="none" stroke="#6b21e8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="27.5" cy="12.5" r="3.5" fill="#ff4fa3"/></svg>
+        </div>
+        <div class="ll-app-desc">
+          <div class="ll-app-heading">
+            <h3>Leppert Labs</h3>
+          </div>
+          <p>My small studio for independent apps and games. New projects show up there as they’re ready, with support and privacy details for each one.</p>
+          <div class="ll-actions">
+            <a class="ll-textlink" href="https://leppertlabs.com/">Visit Leppert Labs <svg class="ll-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
   <section class="ll-wrap">
     <div class="ll-about">
       <h2>There’s usually a personal reason.</h2>
-      <p>Most of what I build starts with something I care about and a tool I wish existed. Coastory grew out of roller coasters; Rooklet grew out of wanting everyday planning to work a little better for me.</p>
+      <p>Most of what I build starts with something I care about and a tool I wish existed. Coastory grew out of roller coasters.</p>
     </div>
   </section>
   <section id="contact" class="ll-contact ll-wrap">

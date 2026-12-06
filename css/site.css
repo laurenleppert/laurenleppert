@@ -884,19 +884,33 @@
   }
 }
 
-/* Link out to Leppert Labs from the selected projects */
-.site-shell .ll-more-apps {
-  margin-top:22px;
-  font-size:14px;
-  color:var(--ll-muted);
-  display:flex;
-  flex-wrap:wrap;
-  align-items:center;
-  gap:6px 16px;
+/* Coastory and the Leppert Labs pointer */
+.site-shell .ll-app-cover.ll-labs-cover {
+  background:#6b21e8;
+  color:#fff;
+}
+.site-shell .ll-app-cover.ll-labs-cover .ll-cover-title {
+  max-width:none;
+}
+.site-shell .ll-labs-mark {
+  position:absolute;
+  right:34px;
+  bottom:-18px;
+  width:42%;
+  max-width:170px;
+  transform:rotate(9deg);
+  filter:drop-shadow(0 18px 24px #16082040);
+}
+.site-shell .ll-flow .ll-work {
+  border-bottom:0;
+}
+.site-shell .ll-hero-art .ll-phone:only-of-type {
+  transform:rotate(6deg);
+  width:48%;
+  max-width:180px;
 }
 .site-shell .ll-section-head p a,
 .site-shell .ll-capabilities p a,
-.site-shell .ll-more-apps span a,
 .site-shell .ll-contact p a {
   color:inherit;
   text-decoration:underline;

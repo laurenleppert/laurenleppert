@@ -1,6 +1,6 @@
 # laurenleppert.com
 
-Lauren Leppert’s personal site: software quality experience, independent apps, and contact information. Built with Eleventy and Nunjucks; hosted on GitHub Pages at [laurenleppert.com](https://laurenleppert.com/).
+Lauren Leppert’s personal site: software quality experience, Coastory, a pointer to [Leppert Labs](https://leppertlabs.com/), and contact information. Built with Eleventy and Nunjucks; hosted on GitHub Pages at [laurenleppert.com](https://laurenleppert.com/).
 
 ## Development
 
@@ -16,7 +16,7 @@ The development server uses port 8080 by default. To use another port, run `npm 
 
 | Location | Purpose |
 | --- | --- |
-| `src/index.njk` | Homepage: introduction, capabilities, apps, experience, personal paragraph, contact |
+| `src/index.njk` | Homepage: introduction, capabilities, experience, Coastory and Leppert Labs, personal paragraph, contact |
 | `src/apps/rooklet/index.njk` | Rooklet overview and matching iOS / Android beta instructions |
 | `src/apps/rooklet/support/index.md` | Rooklet support and feedback contact |
 | `src/apps/rooklet/rooklet.json` | App identity and URLs inherited by its pages |
@@ -34,9 +34,9 @@ App pages use ordinary paths under the personal domain, so future apps do not ne
 ## Content decisions
 
 - The site presents Lauren’s QA experience and her own products. It does not imply she has had paid app or website development clients.
-- Keep contact welcoming without advertising availability. IGS Energy is shown as `(contract)`; omit the recruiting firm. Both IGS and QA consulting run from 2025 to present.
+- Keep contact welcoming without advertising availability. IGS Energy is shown as Senior QA Analyst, 2025 to present, with no contracting history or recruiting firm. QA consulting is not listed.
 - Keep detailed achievements and metrics on LinkedIn. Do not add invented case studies, testimonials, or availability banners.
-- Leppert Labs LLC branding is deferred pending the owner’s decisions about its address and role as app operator.
+- Leppert Labs is Lauren’s app studio and the home of app support and privacy, except Rooklet, whose existing pages stay here unlinked from the homepage. The store accounts have not been converted to the company.
 
 ## Assets and launch follow-ups
 
@@ -46,7 +46,7 @@ App pages use ordinary paths under the personal domain, so future apps do not ne
 - Rooklet product copy reflects Claude’s source review, including rough planning, meals, and movement, while keeping every module optional. Android beta links were approved for publication on 13 September 2026 and are stored in `androidBeta` in `src/apps/rooklet/rooklet.json`. The joining section explains Google Group membership, beta enrollment, and installation in that order. The iOS TestFlight link was approved for publication and verified on 15 September 2026. The overview has matching iOS and Android buttons leading to side-by-side platform instructions. The iOS invitation uses `iosBeta.joinUrl` from the app data; `src/_data/rooklet.js` also exposes that data globally. No pricing or release date is asserted.
 - **Rooklet privacy policy approved for publication on 12 September 2026.** The policy is at `src/apps/rooklet/privacy/index.md`, linked in the Rooklet footer, and uses the existing `lauren@velocicoder.dev` contact. It describes local planning records, optional step access, platform backups and support feedback. Terms and LLC operator details remain deferred; do not add them without approved content.
 
-The homepage uses the same “In beta” badge and “Explore” link for both apps. Keep beta buttons and joining instructions on each app’s page. Coastory’s beta access lives on `https://coastory.app/`. Rooklet retains `#android-beta` and adds `#ios-beta`. The stylesheet URL includes a content hash so returning visitors receive current styles.
+The homepage shows Coastory as “Available now” with an outbound “Explore” link, beside a card pointing to Leppert Labs. Rooklet pages keep their beta buttons and `#ios-beta` / `#android-beta` anchors but are not linked from the homepage. The stylesheet URL includes a content hash so returning visitors receive current styles.
 
 ## Verification and publishing
 

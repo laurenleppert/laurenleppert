@@ -883,3 +883,22 @@
     white-space: normal;
   }
 }
+
+/* Link out to Leppert Labs from the selected projects */
+.site-shell .ll-more-apps {
+  margin-top:22px;
+  font-size:14px;
+  color:var(--ll-muted);
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:6px 16px;
+}
+.site-shell .ll-section-head p a,
+.site-shell .ll-capabilities p a,
+.site-shell .ll-more-apps span a,
+.site-shell .ll-contact p a {
+  color:inherit;
+  text-decoration:underline;
+  text-underline-offset:.18em;
+}

@@ -40,7 +40,7 @@ App pages use ordinary paths under the personal domain, so future apps do not ne
 
 ## Assets and launch follow-ups
 
-- `images/apps/coastory-profile-2026-09.jpg` is Lauren’s profile captured on 12 September 2026, used on the Rooklet and app pages (no longer on the homepage).
+- `images/apps/coastory-profile-2026-09.jpg` is Lauren’s profile captured on 12 September 2026; no longer shown on the homepage, kept for later use.
 - `images/apps/rooklet-today-2026-09-15.jpg` is the fresh Rooklet 0.3.0 simulator capture with fictional data, used in all three website placements. See `images/apps/README.md` for provenance.
 - `images/social-preview-v2.png` is the 1200 × 630 sharing image with the approved “I make better software…” headline; its new URL lets sharing services pick up the revision. `images/favicon.svg` is the small purple L icon. The original `logo.png` remains as a PNG fallback.
 - Rooklet product copy reflects Claude’s source review, including rough planning, meals, and movement, while keeping every module optional. Android beta links were approved for publication on 13 September 2026 and are stored in `androidBeta` in `src/apps/rooklet/rooklet.json`. The joining section explains Google Group membership, beta enrollment, and installation in that order. The iOS TestFlight link was approved for publication and verified on 15 September 2026. The overview has matching iOS and Android buttons leading to side-by-side platform instructions. The iOS invitation uses `iosBeta.joinUrl` from the app data; `src/_data/rooklet.js` also exposes that data globally. No pricing or release date is asserted.

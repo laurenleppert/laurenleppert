@@ -1,15 +1,7 @@
 {
   "appName": "Rooklet",
-  "appEmail": "lauren@velocicoder.dev",
-  "appUrl": "/apps/rooklet/",
-  "supportUrl": "/apps/rooklet/support/",
-  "privacyUrl": "/apps/rooklet/privacy/",
-  "iosBeta": {
-    "joinUrl": "https://testflight.apple.com/join/76uZPDzd"
-  },
-  "androidBeta": {
-    "groupUrl": "https://groups.google.com/g/rooklet-beta",
-    "joinUrl": "https://play.google.com/apps/testing/com.velocicoder.rooklet",
-    "storeUrl": "https://play.google.com/store/apps/details?id=com.velocicoder.rooklet"
-  }
+  "appEmail": "lauren@leppertlabs.com",
+  "appUrl": "https://leppertlabs.com/apps/rooklet/",
+  "supportUrl": "https://leppertlabs.com/apps/rooklet/support/",
+  "privacyUrl": "https://leppertlabs.com/apps/rooklet/privacy/"
 }

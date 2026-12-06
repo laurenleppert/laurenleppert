@@ -902,3 +902,23 @@
   text-decoration:underline;
   text-underline-offset:.18em;
 }
+
+/* Moved-page notices for paths that now live at leppertlabs.com */
+.site-shell .ll-moved {
+  padding-block:72px 96px;
+  max-width:40rem;
+}
+.site-shell .ll-moved h1 {
+  font-family:"Fredoka",sans-serif;
+  font-size:clamp(2rem,5vw,3rem);
+  line-height:1.1;
+  margin-bottom:16px;
+}
+.site-shell .ll-moved p {
+  margin-bottom:20px;
+  color:var(--ll-muted);
+}
+.site-shell .ll-moved-note a {
+  color:inherit;
+  text-decoration:underline;
+}

@@ -6,18 +6,18 @@
 
 ## Purpose and approved positioning
 
-Personal site combining established QA experience, independent apps, and approachable contact information. The homepage and Rooklet overview follow the approved September 2026 design. Coastory links to **coastory.app**; Rooklet and future apps can have public pages under `/apps/` on this domain.
+Personal site combining established QA experience, a short selected-projects section, and approachable contact information. The full app catalog, app support, and app privacy policies live at **leppertlabs.com** (Leppert Labs, Lauren’s one-person app studio, repo `laurenleppert/leppertlabs`). Coastory links to **coastory.app**. Rooklet and Games for Gramma link to their Leppert Labs pages.
 
 - Lauren has built her own apps and websites, but has not been hired to design them for clients. Do not imply client development work.
 - Do not advertise availability or add hiring banners, testimonials, invented case studies, or achievement statistics. LinkedIn holds the detailed résumé.
-- Use **IGS Energy (contract)** and **QA consulting**, both **2025–present**. Omit the recruiting firm’s name.
+- **IGS Energy** is Lauren’s full-time Senior QA role, **2025–present**: she joined as a contractor in December 2025 and converted to full-time in 2026. **QA consulting** is past work shown without dates; do not invent an end date. Omit the recruiting firm’s name. No consulting or services pitch.
 - Preserve approved personal wording (starts “Most of what I build starts with something I care about…”) and AI workflow wording (starts “I use AI across the QA process…”).
 - The approved homepage headline is “I make better software, whether I’m testing it or building it.” Use rounded Fredoka lettering, with a small handwritten “made by me” note beside the app previews and no arrow on that note.
 - Do not use em dashes in public site copy, page titles, sharing metadata, or image text. Use ordinary sentences, commas, colons, or a vertical bar for title separators.
-- Rooklet’s **Android beta** links were approved for publication on 13 September 2026. The overview’s Android button leads to `#android-beta`: join the Google Group, opt into the test, then install from Google Play using the same account. The verified links live in `androidBeta` in its directory data. The **iOS beta** TestFlight link was approved for publication and verified on 15 September 2026. The overview’s matching iOS and Android buttons lead to their respective instruction panels. The URL lives in `iosBeta.joinUrl` in the same directory data; `src/_data/rooklet.js` also exposes that data globally. Keep both platforms described as beta. Both homepage app cards have matching “In beta” badges and “Explore” links only. Keep beta buttons and joining instructions on each app’s page; Coastory’s beta access lives on `https://coastory.app/`. Rooklet’s overview has matching iOS and Android instruction panels, with `#ios-beta` and the preserved `#android-beta` anchors. Source-grounded product copy and privacy facts were obtained from Claude on 11 September 2026. Current public scope includes rough week/month planning and optional habits, meals, and movement. Do not equate a visible habit card with mandatory participation, or promise lossless changes or device-exclusive storage when platform backup can apply. Do not invent release, platform, or pricing claims. All modules, including habits, remain optional to use.
-- Leppert Labs LLC branding and app operator details are deferred.
-- Personal-site contact links use **me@laurenleppert.com**. Rooklet contact, support, and policy pages use **lauren@velocicoder.dev**, supplied by `appEmail` in its directory data. Do not replace the global site email for an app-specific change.
-- Rooklet privacy policy and publication were explicitly approved on 12 September 2026 for `/apps/rooklet/privacy/`, using the existing app contact. The page and Rooklet footer link are present. Terms and LLC operator details still need approved content; do not invent them.
+- Rooklet’s overview, beta instructions, support, and privacy policy moved to `https://leppertlabs.com/apps/rooklet/` in December 2026. `/apps/rooklet/`, `/apps/rooklet/support/`, and `/apps/rooklet/privacy/` here are **redirect stubs that must keep working**, because shipped Rooklet builds link to them. Each stub has a canonical to its Labs page, `noindex`, a script redirect that keeps the `#ios-beta` / `#android-beta` anchor, a meta refresh fallback, and a visible link. Homepage badges: Coastory “Available now”, Rooklet “In beta”. Do not invent release, platform, or pricing claims.
+- Leppert Labs is the customer-facing brand and Leppert Labs LLC the legal name. The Apple and Google store accounts have **not** been converted to the company; do not imply they have. Do not mention employer-related reasons for the company.
+- Personal-site contact links use **me@laurenleppert.com**. App contacts live on Leppert Labs and use **lauren@leppertlabs.com**.
+- The Rooklet privacy policy text (approved 12 September 2026) now lives in the leppertlabs repo; only its contact address changed.
 
 ## Workflow
 
@@ -29,9 +29,9 @@ Personal site combining established QA experience, independent apps, and approac
 ## Source map
 
 - `src/index.njk`: homepage.
-- `src/apps/rooklet/`: overview, inherited app data, and support.
+- `src/apps/rooklet/`: redirect stubs to leppertlabs.com, with directory data for the footer.
+- `src/_includes/layouts/moved.njk`: moved-page notice used by the stubs.
 - `src/_includes/layouts/base.njk`: metadata and shared shell.
-- `src/_includes/layouts/app-information.njk`: support and future approved policy documents.
 - `src/_includes/partials/`: navigation and footer.
 - `src/_data/site.json`: contact, identity, default sharing metadata.
 - `css/base.css`: shared color tokens and reset. `css/site.css`: all layout and component styling.
@@ -43,7 +43,7 @@ Personal site combining established QA experience, independent apps, and approac
 
 Purple light/dark palettes, Manrope for professional text, Fredoka for the name, homepage headline, and selected personal/product headings. Patrick Hand is used only for the “made by me” note. Preserve compact phone imagery on mobile, readable longform pages, and the quiet contact wording.
 
-Both Coastory previews use **Lauren’s profile**, freshly captured from Coastory 0.9.3 (18) on 12 September 2026. Keep Lauren’s profile for profile screenshots; use the sample data and verified CC0/public-domain photos for other Coastory website and store screenshots. Rooklet’s Today image is a 15 September 2026 simulator capture of 0.3.0 (4), with fictional example tasks and the Today / Plan / Tasks / Notes bar. Asset provenance lives in `images/apps/README.md`.
+Both Coastory previews use **Lauren’s profile**, freshly captured from Coastory 0.9.3 (18) on 12 September 2026. Keep Lauren’s profile for profile screenshots; use the sample data and verified CC0/public-domain photos for other Coastory website and store screenshots. Rooklet’s Today image is a 15 September 2026 simulator capture of 0.3.0 (4), with fictional example tasks and the Today / Plan / Tasks / Notes bar. Coastory is shown as released. Asset provenance lives in `images/apps/README.md`.
 
 The site works as static HTML without JavaScript; only the theme preference is enhanced. Fonts come from Google Fonts as in the previous site. See README for policy-page integration and launch follow-ups.
 

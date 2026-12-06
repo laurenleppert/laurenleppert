@@ -884,35 +884,27 @@
   }
 }
 
-/* Coastory and the Leppert Labs pointer */
-.site-shell .ll-app-cover.ll-labs-cover {
-  background:#6b21e8;
-  color:#fff;
+/* One-page calling card */
+.site-shell .ll-hero.ll-hero-solo {
+  grid-template-columns:minmax(0,1fr);
+  padding-block:56px 52px;
 }
-.site-shell .ll-app-cover.ll-labs-cover .ll-cover-title {
-  max-width:none;
+.site-shell .ll-hero-solo .ll-hero-copy p {
+  max-width:58ch;
 }
-.site-shell .ll-labs-mark {
-  position:absolute;
-  right:34px;
-  bottom:-18px;
-  width:42%;
-  max-width:170px;
-  transform:rotate(9deg);
-  filter:drop-shadow(0 18px 24px #16082040);
-}
-.site-shell .ll-flow .ll-work {
-  border-bottom:0;
-}
-.site-shell .ll-hero-art .ll-phone:only-of-type {
-  transform:rotate(6deg);
-  width:48%;
-  max-width:180px;
+@container(min-width:571px) {
+  .site-shell .ll-capabilities.ll-capabilities-two {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
 }
 .site-shell .ll-section-head p a,
 .site-shell .ll-capabilities p a,
+.site-shell .ll-about p a,
 .site-shell .ll-contact p a {
   color:inherit;
   text-decoration:underline;
   text-underline-offset:.18em;
+}
+.site-shell .ll-work.ll-work-flat {
+  border-bottom:0;
 }

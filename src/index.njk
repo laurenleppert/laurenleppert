@@ -7,7 +7,7 @@ layout: layouts/base.njk
       <h1>I make better software, whether I’m testing it or building it.</h1>
       <p>I’m a Senior QA Analyst at IGS Energy, where I own quality for a CRM team from planning through release. I’ve spent more than a decade in software quality, and what I care about most is making risk visible early enough that a team can still do something about it.</p>
       <div class="ll-actions">
-        <a class="ll-primary" href="/#experience">My experience <svg class="ll-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a><a class="ll-textlink" href="{{ site.social.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn <svg class="ll-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
+        <a class="ll-primary" href="/#experience">My experience <svg class="ll-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a><a class="ll-textlink" href="/#apps">What I build <svg class="ll-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
       </div>
     </div>
   </section>
@@ -51,10 +51,48 @@ layout: layouts/base.njk
       </div>
     </div>
   </section>
-  <section id="apps" class="ll-wrap">
-    <div class="ll-about">
-      <h2>I also build apps.</h2>
-      <p>Most of what I build starts with something I care about and a tool I wish existed. Coastory grew out of roller coasters and has its own home at <a href="{{ coastory.appUrl }}">coastory.app</a>. The rest of my apps live at <a href="https://leppertlabs.com/">Leppert Labs</a>.</p>
+  <section id="apps" class="ll-section ll-wrap">
+    <div class="ll-section-head">
+      <h2>What I build</h2>
+      <p>Outside of work I design, build, test, and ship my own apps. Most start with something I care about and a tool I wish existed. Coastory grew out of roller coasters, and the rest live at <a href="https://leppertlabs.com/">Leppert Labs</a>.</p>
+    </div>
+    <div class="ll-app-grid">
+      <article>
+        <div class="ll-app-cover">
+          <div class="ll-cover-title">
+            <img src="/images/apps/coastory-icon.webp" alt="" width="41" height="41">Every ride<br>has a story.
+          </div>
+          <figure class="ll-phone ll-profile-phone">
+            <img src="/images/apps/coastory-profile-2026-09.jpg" alt="Lauren’s Coastory profile, with coaster credits, parks visited, and favorite rides" width="660" height="1319">
+          </figure>
+        </div>
+        <div class="ll-app-desc">
+          <div class="ll-app-heading">
+            <h3>Coastory</h3>
+            <span class="ll-status">Available now</span>
+          </div>
+          <p>A place to keep your roller coaster history, revisit park visits, and remember the details of each ride.</p>
+          <p class="ll-ownership">My own product, from the first concept through development, testing, and release.</p>
+          <div class="ll-actions">
+            <a class="ll-textlink" href="{{ coastory.appUrl }}" target="_blank" rel="noopener noreferrer">Explore Coastory <svg class="ll-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
+          </div>
+        </div>
+      </article>
+      <article>
+        <div class="ll-app-cover ll-labs-cover">
+          <div class="ll-cover-title">More apps<br>and games.</div>
+          <svg class="ll-labs-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect x="1" y="1" width="38" height="38" rx="11" fill="#fff"/><path d="M14 9v20h13" fill="none" stroke="#6b21e8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="27.5" cy="12.5" r="3.5" fill="#ff4fa3"/></svg>
+        </div>
+        <div class="ll-app-desc">
+          <div class="ll-app-heading">
+            <h3>Leppert Labs</h3>
+          </div>
+          <p>Home for my other apps and games, including Games for Gramma, with support and privacy details for each one.</p>
+          <div class="ll-actions">
+            <a class="ll-textlink" href="https://leppertlabs.com/">Visit Leppert Labs <svg class="ll-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
+          </div>
+        </div>
+      </article>
     </div>
   </section>
   <section id="contact" class="ll-contact ll-wrap">

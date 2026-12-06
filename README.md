@@ -16,7 +16,7 @@ The development server uses port 8080 by default. To use another port, run `npm 
 
 | Location | Purpose |
 | --- | --- |
-| `src/index.njk` | Homepage, a one-page calling card: introduction and current role, what I work on, experience, a short apps paragraph, contact |
+| `src/index.njk` | Homepage, a one-page calling card: introduction and current role, what I work on, experience, a “What I build” showcase of Coastory and Leppert Labs, contact |
 | `src/apps/rooklet/index.njk` | Rooklet overview and matching iOS / Android beta instructions |
 | `src/apps/rooklet/support/index.md` | Rooklet support and feedback contact |
 | `src/apps/rooklet/rooklet.json` | App identity and URLs inherited by its pages |
@@ -40,13 +40,13 @@ App pages use ordinary paths under the personal domain, so future apps do not ne
 
 ## Assets and launch follow-ups
 
-- `images/apps/coastory-profile-2026-09.jpg` is Lauren’s profile captured on 12 September 2026; no longer shown on the homepage, kept for later use.
+- `images/apps/coastory-profile-2026-09.jpg` is Lauren’s profile captured on 12 September 2026, used in the homepage Coastory card.
 - `images/apps/rooklet-today-2026-09-15.jpg` is the fresh Rooklet 0.3.0 simulator capture with fictional data, used in all three website placements. See `images/apps/README.md` for provenance.
 - `images/social-preview-v2.png` is the 1200 × 630 sharing image with the approved “I make better software…” headline; its new URL lets sharing services pick up the revision. `images/favicon.svg` is the small purple L icon. The original `logo.png` remains as a PNG fallback.
 - Rooklet product copy reflects Claude’s source review, including rough planning, meals, and movement, while keeping every module optional. Android beta links were approved for publication on 13 September 2026 and are stored in `androidBeta` in `src/apps/rooklet/rooklet.json`. The joining section explains Google Group membership, beta enrollment, and installation in that order. The iOS TestFlight link was approved for publication and verified on 15 September 2026. The overview has matching iOS and Android buttons leading to side-by-side platform instructions. The iOS invitation uses `iosBeta.joinUrl` from the app data; `src/_data/rooklet.js` also exposes that data globally. No pricing or release date is asserted.
 - **Rooklet privacy policy approved for publication on 12 September 2026.** The policy is at `src/apps/rooklet/privacy/index.md`, linked in the Rooklet footer, and uses the existing `lauren@velocicoder.dev` contact. It describes local planning records, optional step access, platform backups and support feedback. Terms and LLC operator details remain deferred; do not add them without approved content.
 
-The homepage mentions Coastory and Leppert Labs in one short text paragraph, with no app cards or screenshots. Rooklet pages keep their beta buttons and `#ios-beta` / `#android-beta` anchors but are not linked from the homepage. The stylesheet URL includes a content hash so returning visitors receive current styles.
+The homepage’s “What I build” section showcases Coastory (cover, screenshot, Explore link) beside a Leppert Labs card. Rooklet pages keep their beta buttons and `#ios-beta` / `#android-beta` anchors but are not linked from the homepage. The stylesheet URL includes a content hash so returning visitors receive current styles.
 
 ## Verification and publishing
 

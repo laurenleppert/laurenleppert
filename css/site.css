@@ -411,6 +411,7 @@
   font-size:14px;
   color:var(--ll-muted);
   margin-top:12px;
+  max-width:62ch;
   max-width:47ch;
 }
 .site-shell .ll-contact .ll-actions {
@@ -525,6 +526,7 @@
 }
 .site-shell .ll-beta-steps li+li {
   margin-top:12px;
+  max-width:62ch;
 }
 .site-shell .ll-beta-steps li::marker {
   color:var(--ll-purple);
@@ -907,4 +909,28 @@
 }
 .site-shell .ll-work.ll-work-flat {
   border-bottom:0;
+}
+.site-shell .ll-app-cover.ll-labs-cover {
+  background:#6b21e8;
+  color:#fff;
+}
+.site-shell .ll-app-cover.ll-labs-cover .ll-cover-title {
+  max-width:none;
+}
+.site-shell .ll-labs-mark {
+  position:absolute;
+  right:34px;
+  bottom:-18px;
+  width:42%;
+  max-width:170px;
+  transform:rotate(9deg);
+  filter:drop-shadow(0 18px 24px #16082040);
+}
+.site-shell #apps .ll-section-head {
+  display:block;
+  max-width:46rem;
+}
+.site-shell #apps .ll-section-head p {
+  margin-top:12px;
+  max-width:62ch;
 }

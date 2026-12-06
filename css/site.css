@@ -947,3 +947,33 @@
   text-decoration:underline;
   text-underline-offset:.18em;
 }
+.site-shell .ll-hero.ll-hero-portrait {
+  align-items:center;
+  padding-block:56px 52px;
+}
+.site-shell .ll-portrait {
+  margin:0;
+  justify-self:center;
+  width:min(100%,320px);
+}
+.site-shell .ll-portrait img {
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:4/5;
+  object-fit:cover;
+  object-position:50% 20%;
+  border-radius:28px;
+  transform:rotate(2deg);
+  box-shadow:0 18px 40px #1608202e;
+}
+@container(max-width:570px) {
+  .site-shell .ll-portrait {
+    order:-1;
+    justify-self:start;
+    width:150px;
+  }
+  .site-shell .ll-portrait img {
+    border-radius:22px;
+  }
+}

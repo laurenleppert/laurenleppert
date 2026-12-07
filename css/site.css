@@ -411,6 +411,7 @@
   font-size:14px;
   color:var(--ll-muted);
   margin-top:12px;
+  max-width:62ch;
   max-width:47ch;
 }
 .site-shell .ll-contact .ll-actions {
@@ -525,6 +526,7 @@
 }
 .site-shell .ll-beta-steps li+li {
   margin-top:12px;
+  max-width:62ch;
 }
 .site-shell .ll-beta-steps li::marker {
   color:var(--ll-purple);
@@ -881,5 +883,97 @@
     display: inline-block;
     max-width: calc(100% - 50px);
     white-space: normal;
+  }
+}
+
+/* One-page calling card */
+.site-shell .ll-hero.ll-hero-solo {
+  grid-template-columns:minmax(0,1fr);
+  padding-block:56px 52px;
+}
+.site-shell .ll-hero-solo .ll-hero-copy p {
+  max-width:58ch;
+}
+@container(min-width:571px) {
+  .site-shell .ll-capabilities.ll-capabilities-two {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+}
+.site-shell .ll-section-head p a,
+.site-shell .ll-capabilities p a,
+.site-shell .ll-about p a,
+.site-shell .ll-contact p a {
+  color:inherit;
+  text-decoration:underline;
+  text-underline-offset:.18em;
+}
+.site-shell .ll-work.ll-work-flat {
+  border-bottom:0;
+}
+.site-shell .ll-app-cover.ll-labs-cover {
+  background:#6b21e8;
+  color:#fff;
+}
+.site-shell .ll-app-cover.ll-labs-cover .ll-cover-title {
+  max-width:none;
+}
+.site-shell .ll-labs-mark {
+  position:absolute;
+  right:34px;
+  bottom:-18px;
+  width:42%;
+  max-width:170px;
+  transform:rotate(9deg);
+  filter:drop-shadow(0 18px 24px #16082040);
+}
+.site-shell #apps .ll-section-head {
+  display:block;
+  max-width:46rem;
+}
+.site-shell #apps .ll-section-head p {
+  margin-top:12px;
+  max-width:62ch;
+}
+.site-shell .ll-app-grid.ll-app-solo {
+  grid-template-columns:minmax(0,1fr);
+  max-width:620px;
+}
+.site-shell .ll-more-link {
+  margin:28px 0 0;
+  font-size:15px;
+}
+.site-shell .ll-more-link a {
+  color:inherit;
+  text-decoration:underline;
+  text-underline-offset:.18em;
+}
+.site-shell .ll-hero.ll-hero-portrait {
+  align-items:center;
+  padding-block:56px 52px;
+}
+.site-shell .ll-portrait {
+  margin:0;
+  justify-self:center;
+  width:min(100%,320px);
+}
+.site-shell .ll-portrait img {
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:4/5;
+  object-fit:cover;
+  object-position:50% 20%;
+  border-radius:28px;
+  transform:rotate(2deg);
+  box-shadow:0 18px 40px #1608202e;
+}
+@container(max-width:570px) {
+  .site-shell .ll-portrait {
+    order:-1;
+    justify-self:start;
+    width:150px;
+  }
+  .site-shell .ll-portrait img {
+    border-radius:22px;
   }
 }
